@@ -106,7 +106,7 @@ It is not on npm. Each `master` commit whose CI passed has a prerelease, `pkg-<c
 `npm pack` writes it, and a consumer installs it by that asset's URL:
 
 ```json
-"@apackdev/orderings": "https://github.com/spankyed/apack-orderings/releases/download/pkg-<commit>/apackdev-orderings-0.1.0.tgz"
+"@apackdev/orderings": "https://github.com/apackdev/apack-orderings/releases/download/pkg-<commit>/apackdev-orderings-0.1.0.tgz"
 ```
 
 ## License
